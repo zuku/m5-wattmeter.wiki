@@ -1,0 +1,10 @@
+使用方法
+------
+
+|ID|名前|通常(Normal)|注意(Caution)|警告(Warning)|
+|---:|----|----|----|----|
+|0|`FACE_BASIC_DARK`|<img src="https://user-images.githubusercontent.com/359700/231120020-f4578bb8-39f9-4547-aac5-0aa3841d0426.jpg" width="200">|<img src="https://user-images.githubusercontent.com/359700/231120252-e8cacf0e-38e1-417d-aca0-d0c90af70a50.jpg" width="200">|<img src="https://user-images.githubusercontent.com/359700/231120273-dc98b115-e883-4590-b5ef-2b2bb9c7b741.jpg" width="200">|
+|1|`FACE_BASIC_LIGHT`|<img src="https://user-images.githubusercontent.com/359700/231120496-5cbc15a5-daf1-4252-8666-2885cd7d98b8.jpg" width="200">|<img src="https://user-images.githubusercontent.com/359700/231120252-e8cacf0e-38e1-417d-aca0-d0c90af70a50.jpg" width="200">|<img src="https://user-images.githubusercontent.com/359700/231120273-dc98b115-e883-4590-b5ef-2b2bb9c7b741.jpg" width="200">|
+|2|`FACE_BARGRAPH`|<img src="https://user-images.githubusercontent.com/359700/231120683-b063a936-8e1a-4875-a5c2-f4a293c4764a.jpg" width="200">|<img src="https://user-images.githubusercontent.com/359700/231120711-4a080c02-b57f-4691-8bb8-c984895d6598.jpg" width="200">|<img src="https://user-images.githubusercontent.com/359700/231120722-8a1bd714-c13c-4378-8ad9-dca143905a7d.jpg" width="200">|
+|3|`FACE_7SEG`|<img src="https://user-images.githubusercontent.com/359700/232430510-e5a30260-7896-49cb-bef5-bc8438f2335c.jpg" width="200">|<img src="https://user-images.githubusercontent.com/359700/232430551-5ea98541-198f-4311-bb25-504d99e42a91.jpg" width="200">|<img src="https://user-images.githubusercontent.com/359700/232430564-3ebf23db-1fbe-448d-b5e4-afd0e1f96b9c.jpg" width="200">|
+|4|`FACE_HAKONE`|<img src="https://user-images.githubusercontent.com/359700/232430897-29e548b1-c122-49fd-b884-5d2dff8e700e.jpg" width="200">|<img src="https://user-images.githubusercontent.com/359700/232430920-d3b18e5a-0656-4acf-8f36-79fd16137ac6.jpg" width="200">|<img src="https://user-images.githubusercontent.com/359700/232430930-bc254475-420b-4a22-adae-9e91954ebbeb.jpg" width="200">|
